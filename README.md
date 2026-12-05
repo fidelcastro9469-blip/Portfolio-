@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -249,7 +248,7 @@ footer {
 <body>
 
 <header>
-  <div class="logo">MY PORTFOLIO.</div>
+  <div class="logo">FC CREATIVE DESIGNS.</div>
   <nav>
     <a href="#home">Home</a>
     <a href="#about">About</a>
