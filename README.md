@@ -287,7 +287,7 @@ footer {
   <h2 class="section-title">My <span class="gold">Services</span></h2>
   <div class="grid">
 
-    <div class="card">
+    <div class="card">hi
       <h3>Web Development</h3>
       <p>Responsive websites, landing pages,
       business websites and online stores.</p>
@@ -427,9 +427,43 @@ footer {
 </section>
 
 <footer>
-  <p>© 2026 My Creative Portfolio. All Rights Reserved.</p>
+  <p>© 2026 FC Creative Designs. All Rights Reserved.</p>
   <p>Designed with creativity.</p>
 </footer>
+
+<section id="services" style="background:#101010;color:white;padding:60px 20px;text-align:center;">
+<h2 style="color:#d6ad55;font-size:32px;">OUR SERVICES</h2>
+<p>Creative solutions to grow your business.</p>
+
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:20px;">
+
+<div style="border:1px solid #d6ad55;padding:25px;border-radius:12px;max-width:250px;">
+<h3>Website Development</h3>
+<p>Modern, responsive business websites.</p>
+</div>
+
+<div style="border:1px solid #d6ad55;padding:25px;border-radius:12px;max-width:250px;">
+<h3>E-commerce Design</h3>
+<p>Online stores that showcase your products.</p>
+</div>
+
+<div style="border:1px solid #d6ad55;padding:25px;border-radius:12px;max-width:250px;">
+<h3>Graphic Design</h3>
+<p>Creative graphics for your brand.</p>
+</div>
+
+<div style="border:1px solid #d6ad55;padding:25px;border-radius:12px;max-width:250px;">
+<h3>Logo & Branding</h3>
+<p>Professional visual brand identity.</p>
+</div>
+
+<div style="border:1px solid #d6ad55;padding:25px;border-radius:12px;max-width:250px;">
+<h3>Social Media Design</h3>
+<p>Eye-catching social media graphics.</p>
+</div>
+
+</div>
+</section>
 
 </body>
 </html>
